@@ -4,8 +4,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int load(unsigned char* img, unsigned char* stamp);
-unsigned char* markImage(unsigned char* img, unsigned char* stamp);
-void write(unsigned char* markedImg);
+int markImage(char* img, char* stamp, char* markedImg);
 
 #endif

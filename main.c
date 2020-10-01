@@ -21,9 +21,7 @@ int main(int argc, char* argv[])
         printf("Correct number of arguments passed. Starting process...\n");
     }
 
-    mainWidth, mainHeight, stampWidth, stampHeight = load(argv[1], argv[2]);
-    argv[3] = markImage(argv[1], argv[2]);
-    write(argv[3]);
+    mainWidth, mainHeight, stampWidth, stampHeight = markImage(argv[1], argv[2], argv[3]);
 
     return 0;
 }
