@@ -46,11 +46,10 @@ int markImage(char* img, char* stamp, char* markedImg)
             mainImg[(((y + yOffset) * mainWidth) + (x + xOffset)) * 3] = stampImg[((y * stampWidth) + x) * 3]; // Multiply by 3 for modifying only the red channel
         }
     }
-
-    stbi_image_free(stampImg);
     
     stbi_write_png(markedImg, mainWidth, mainHeight, 3, mainImg, 0);
-    stbi_image_free(img);
+    stbi_image_free(mainImg);
+    stbi_image_free(stampImg);
 
     printf("Created watermarked image successfully!\n");
 }
